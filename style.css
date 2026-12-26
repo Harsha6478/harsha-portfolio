@@ -2127,3 +2127,15 @@ body.intro-active {
 .project-card:hover .project-image img {
     transform: scale(1.04);
 }
+
+
+/* HIDE NETLIFY DEPLOY BADGE */
+body > [id*="netlify"],
+body > [class*="netlify"],
+iframe[src*="netlify"],
+a[href*="netlify.com"][target="_blank"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
